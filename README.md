@@ -246,22 +246,4 @@ git push origin feature-name
 
 This project is licensed under the MIT License.
 
----
 
-## 👩‍💻 Author
-
-**Yashoda Bonthu**
-
-GitHub: https://github.com/your-github-username
-
-LinkedIn: https://linkedin.com/in/your-linkedin-profile
-
----
-
-## ⭐ Support
-
-If you found this project useful, consider giving it a ⭐ on GitHub.
-
-It helps others discover the project and motivates further development.
-
----
